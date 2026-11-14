@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- Copyright (C) 2026 Pau Aliagas <linuxnow@gmail.com> -->
+> This repository is archived: the host now lives in [Open-Mixer/omx-clap-core](https://github.com/Open-Mixer/omx-clap-core).
+
 omx-clap-host
 =============
 
